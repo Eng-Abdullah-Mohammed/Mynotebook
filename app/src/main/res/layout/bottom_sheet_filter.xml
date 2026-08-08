@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="?attr/colorSurface">
+
+    <!-- العنوان -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/filter_tasks"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface"
+        android:gravity="center"
+        android:paddingBottom="20dp" />
+
+    <!-- كرت التصفية -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="1dp"
+        app:cardBackgroundColor="?attr/colorSurfaceVariant">
+
+        <RadioGroup
+            android:id="@+id/radioGroupFilter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <RadioButton
+                android:id="@+id/radioAll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_all_tasks"
+                android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
+                android:paddingVertical="12dp"
+                app:buttonTint="@color/switch_thumb"/>
+
+            <RadioButton
+                android:id="@+id/radioWithReminder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_with_reminder"
+                android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
+                android:paddingVertical="12dp"
+                app:buttonTint="@color/switch_thumb"/>
+
+            <RadioButton
+                android:id="@+id/radioWithoutReminder"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/filter_without_reminder"
+                android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
+                android:paddingVertical="12dp"
+                app:buttonTint="@color/switch_thumb"/>
+        </RadioGroup>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- الأزرار -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:paddingTop="24dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnResetFilter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/reset_filter"
+            app:cornerRadius="12dp"
+            app:backgroundTint="?attr/colorSurfaceVariant"
+            android:textColor="?attr/colorOnSurface"
+            android:layout_marginEnd="8dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnApplyFilter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/apply"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#EB2FCE5B"
+            android:textColor="?attr/colorOnPrimary"/>
+    </LinearLayout>
+
+</LinearLayout>

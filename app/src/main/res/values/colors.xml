@@ -1,0 +1,15 @@
+<resources>
+    <color name="bg_start">#E0F7FA</color>
+    <color name="bg_center">#FFFFFF</color>
+    <color name="bg_end">#B2EBF2</color>
+
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="text_primary">#333333</color>
+    <color name="text_hint">#999999</color>
+    <color name="icon_tint">#666666</color>
+    <!-- Dialog Button -->
+    <color name="btnEditColor">#FFFFFF</color>
+    <color name="btnDeleteColor">#FFFFFF</color>
+
+</resources>

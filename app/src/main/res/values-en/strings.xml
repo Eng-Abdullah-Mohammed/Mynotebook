@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <string name="app_name">MyNotebook</string>
+        <string name="settings_title">Settings</string>
+        <string name="appearance">Appearance</string>
+        <string name="dark_mode">Dark Mode</string>
+        <string name="dark_mode_desc">Enable dark theme for the app</string>
+        <string name="notifications_settings">Notification Settings</string>
+        <string name="enable_notifications">Enable Notifications</string>
+        <string name="enable_notifications_desc">Receive task reminder notifications</string>
+        <string name="enable_vibration">Enable Vibration</string>
+        <string name="enable_vibration_desc">Vibrate device when notifications arrive</string>
+        <string name="enable_sound">Notification Sound</string>
+        <string name="enable_sound_desc">Play sound when notification arrives</string>
+        <string name="select_sound">Select Notification Sound</string>
+        <string name="test_sound">Test Sound</string>
+        <string name="repeat_notification">Repeat Notification</string>
+        <string name="reminder_before">Reminder Before</string>
+        <string name="about_app">About App</string>
+        <string name="app_version">Version 1.0.0</string>
+        <string name="app_description">App to manage study tasks and important appointments</string>
+        <string name="language">Language</string>
+        <string name="selected_sound_prefix">Selected Sound: </string>
+        <string name="lang_ar">English</string>
+        <string name="choose_language">Choose App Language</string>
+
+        <string name="task_title">Task Title</string>
+        <string name="task_description">Description</string>
+        <string name="enable_reminder">Enable Reminder</string>
+        <string name="pick_date">Pick Date</string>
+        <string name="pick_time">Pick Time</string>
+        <string name="save">Save</string>
+        <string name="cancel">Cancel</string>
+
+    <!--mainActivity-->
+        <string name="search_tasks_hint">Search tasks...</string>
+        <string name="filter">Filter</string>
+        <string name="settings">Settings</string>
+
+    <!-- Dialog -->
+
+    <string name="reminder_time">12/12/2024 08:30</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+
+
+        <string name="filter_tasks">Filter Tasks</string>
+        <string name="filter_all_tasks">All Tasks</string>
+        <string name="filter_with_reminder">Tasks with Reminder</string>
+        <string name="filter_without_reminder">Tasks without Reminder</string>
+        <string name="reset_filter">Reset</string>
+        <string name="apply">Apply</string>
+
+
+
+<!--java -->
+<string name="welcome_title">Welcome to My Notebook!</string>
+<string name="welcome_message">
+        To ensure reminders and notifications work properly, we need some permissions.
+    </string>
+<string name="ok">OK</string>
+<string name="later">Later</string>
+<string name="permission_later_toast">
+        You can change permissions later from settings.
+    </string>
+
+
+<string name="task_deleted">Task deleted</string>
+<string name="undo">Undo</string>
+
+<string name="task_added_with_reminder">Task added and reminder enabled</string>
+<string name="task_added">Task added</string>
+<string name="task_updated">Task updated</string>
+<string name="exact_alarm_enabled">Exact alarms enabled</string>
+</resources>
+
+

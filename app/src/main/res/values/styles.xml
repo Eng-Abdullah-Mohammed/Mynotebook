@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dialog theme with window animation -->
+    <style name="MyDialogTheme" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+        <item name="android:alertDialogStyle">@style/MyAlertDialogStyle</item>
+        <item name="android:windowAnimationStyle">@style/MyDialogWindowAnimation</item>
+    </style>
+
+    <style name="MyAlertDialogStyle" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <!-- يمكن تعديل النصوص أو الألوان هنا -->
+
+    </style>
+
+    <style name="MyDialogWindowAnimation">
+        <item name="android:windowEnterAnimation">@anim/slide_up</item>
+        <item name="android:windowExitAnimation">@anim/slide_up</item>
+    </style>
+<!--    <style name="Theme.MyNotebook"-->
+<!--        parent="Theme.MaterialComponents.DayNight.NoActionBar">-->
+<!--        <item name="colorPrimary">#620000</item>-->
+
+<!--    </style>-->
+
+</resources>

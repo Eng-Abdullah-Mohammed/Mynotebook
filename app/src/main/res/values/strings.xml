@@ -1,0 +1,76 @@
+<resources>
+    <!--الاعدادات-->
+    <string name="app_name">مفكرتي</string>
+        <string name="settings_title">الإعدادات</string>
+        <string name="appearance">المظهر</string>
+        <string name="dark_mode">الوضع الداكن</string>
+        <string name="dark_mode_desc">تفعيل المظهر الداكن للتطبيق</string>
+        <string name="notifications_settings">إعدادات التنبيهات</string>
+        <string name="enable_notifications">تفعيل الإشعارات</string>
+        <string name="enable_notifications_desc">استقبال إشعارات التذكير بالمهام</string>
+        <string name="enable_vibration">تفعيل الاهتزاز</string>
+        <string name="enable_vibration_desc">اهتزاز الجهاز عند وصول الإشعارات</string>
+        <string name="enable_sound">صوت التنبيه</string>
+        <string name="enable_sound_desc">تشغيل صوت عند وصول التنبيه</string>
+        <string name="select_sound">اختيار صوت التنبيه</string>
+        <string name="test_sound">تجربة الصوت</string>
+        <string name="repeat_notification">تكرار التنبيه</string>
+        <string name="reminder_before">التنبيه قبل الموعد</string>
+        <string name="about_app">حول التطبيق</string>
+        <string name="app_version">إصدار 1.0.0</string>
+        <string name="app_description">تطبيق لإدارة المهام الدراسية والمواعيد المهمة</string>
+        <string name="language">اللغة</string>
+        <string name="selected_sound_prefix">الصوت المختار: </string>
+       <string name="lang_ar">العربية</string>
+      <string name="choose_language">اختر لغة التطبيق</string>
+    <!--اضافة مهمة-->
+
+    <string name="task_title">عنوان المهمة</string>
+        <string name="task_description">الوصف</string>
+        <string name="enable_reminder">تفعيل التنبيه</string>
+        <string name="pick_date">اختيار التاريخ</string>
+        <string name="pick_time">اختيار الوقت</string>
+        <string name="save">حفظ</string>
+        <string name="cancel">إلغاء</string>
+    <!--mainActivity-->
+
+        <string name="search_tasks_hint">ابحث في المهام...</string>
+        <string name="filter">تصفية</string>
+        <string name="settings">الإعدادات</string>
+
+
+    <string name="reminder_time">12/12/2024 08:30</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="close">إغلاق</string>
+
+<string name="filter_tasks">تصفية المهام</string>
+<string name="filter_all_tasks">جميع المهام</string>
+<string name="filter_with_reminder">المهام ذات المنبه</string>
+<string name="filter_without_reminder">المهام بدون منبه</string>
+<string name="reset_filter">إعادة تعيين</string>
+<string name="apply">تطبيق</string>
+
+  <!-- نصوص جافا-->
+<string name="welcome_title">مرحباً في مفكرتي!</string>
+<string name="welcome_message">
+        لعمل المنبهات والإشعارات بشكل صحيح، نحتاج إلى صلاحيات الاشعارات
+    </string>
+<string name="ok">موافق</string>
+<string name="later">لاحقاً</string>
+<string name="permission_later_toast">
+        يمكنك تعديل الصلاحيات لاحقاً من الإعدادات
+    </string>
+
+<string name="task_deleted">تم حذف المهمة</string>
+<string name="undo">تراجع</string>
+
+<string name="task_added_with_reminder">تم إضافة المهمة وتفعيل المنبه</string>
+<string name="task_added">تم إضافة المهمة</string>
+<string name="task_updated">تم تحديث المهمة</string>
+<string name="exact_alarm_enabled">تم تفعيل التنبيهات الدقيقة</string>
+</resources>
+
+
+
+
